@@ -1,0 +1,47 @@
+.profile-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  background: #f4f6f9;
+}
+
+.profile-card {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.profile-card h2 {
+  margin-bottom: 15px;
+}
+
+.profile-card label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+
+.profile-card p {
+  margin: 5px 0;
+}
+
+.profile-card input {
+  width: 100%;
+  padding: 6px;
+  margin-top: 5px;
+}
+
+.badge {
+  background: gold;
+  padding: 5px 10px;
+  display: inline-block;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.buttons button {
+  margin-right: 10px;
+  padding: 6px 12px;
+}
