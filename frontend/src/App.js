@@ -15,7 +15,7 @@ function App() {
 
         {/* Login Page */}
         <Route path="/" element={<Login />} />
-          <Route path="/" element={<Dashboard />} />
+       
 
         {/* Dashboard Pages */}
         <Route path="/dashboard" element={<Dashboard />} />

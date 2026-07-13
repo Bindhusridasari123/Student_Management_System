@@ -18,14 +18,15 @@ function Students() {
     fetchStudents();
   }, []);
 
-  const fetchStudents = async () => {
-    try {
-      const response = await API.get("list/");
-      setStudents(response.data);
-    } catch (error) {
-      console.log(error);
-    }
-  };
+const fetchStudents = async () => {
+  try {
+    const response = await API.get("list/");
+    console.log("API Response:", response.data);
+    setStudents(response.data);
+  } catch (error) {
+    console.log("API Error:", error);
+  }
+};
 
   const handleChange = (e) => {
     setFormData({
